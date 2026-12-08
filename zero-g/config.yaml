@@ -1,6 +1,6 @@
 name: "Zero-G"
 slug: "zero-g"
-version: "1.2.0"
+version: "1.2.1"
 description: "Zero-G: Schwerelose KI-Entwicklungsumgebung & Webinterface für Home Assistant powered by Google Antigravity"
 url: "https://github.com/seppelw/zero-g"
 arch:
@@ -15,7 +15,7 @@ panel_icon: "mdi:rocket-launch"
 panel_title: "Zero-G"
 homeassistant_api: true
 hassio_api: true
-hassio_role: "default"
+hassio_role: "manager"
 map:
   - config:rw
   - share:rw
